@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Dr. Heba Journey</title>
+<meta name="claude:search" content="Dr. Heba Journey is a pink, colorful study companion for internal medicine residents. It combines a full textbook syllabus checklist (11 chapters with page numbers) with a study timer (count up or countdown with alarm), saved sessions, a ranked donut chart of study time, and progress rings. Saved in the browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAJzUlEQVR4nN1ZSYycVxGuqvf+pffZZ7yO7SQkduzxkg0FoggpFlEIB6SETRFcEEJwQUIRihAHQAgOHBLBARCEKAgIyyUoiZRFURyFLMZ24tjjpe1ZPPFs3dPT3dPbv7xXxaHHC4FM9zgHIkq/fqlfv/+vr+t9VfW918jM8FEy+l8DeL/93wASAZF/G2FeHXnf+DoN7bVxCBEBhBkQr3xswyL6MLDWHyEBQJQgNHOLSNR2LI1m8MpbvFRGIi5XJQgBEa4Jkl7fdBYglFq99ujvqLfPuXHUP/hJEDHTs+Er/8SkD2HY/OvzastI4nP3AF4LHwhA1nEpAkR0HDCGy1UzPR+dOAOI0TunKZfh5XJ4+CQA8XIZEUF4fS8HARA0bLtCjgjMvFTBdJKSCWm2qj98TPUPUm9WolZ8/Cz19nClQkODJj+Refjr7oHdwnaVT+uxLpcMIYyiV4+xYfJd984xTCayj3yz8u0fqa2bVX+fd+ftbTpLs8VLZbhM9vVbF4BEgIjrLV4o0d4bZbnKyytquL/5h6fdW/dTNhOfn4xPnZU4RtdRQ0PeJ26P3jhO/T16x6iwXS+ybiKEAIBJHxKeVGvgOhDFzb+/KLUQM6nmM8+DsehoYQZruVzlckViE585l/vZI+h7ILIuTLpzbiIACDgaXQ3NgDYNR8fGzalJvWlD89kXUStIOGAM5XLuvt2qtwcHeiCZiF89HB0d9+66TUBABJAA/qOW/ldAXcEWAUXgOBJE4PvxibM0OBCfOQfCoBywFhzt33UH9fVKK4DI0IaM9+B9nJ+y07Pge1yuQRjpndvAdaFTdeo67RHR1WAtWCvMlE7ZpRJqDQBijBoapFxOmi1AlGZgT+RluYobhuIjp+z0vNQaAAIIgJ0ddZeWIgAISgEzCEsYxqfzEoZAtFq4o1jkUmYRgqN5dgETPnouxJEa6FGbhyWMoYs2Re0u2fkCAEUSG/R95TjRydPAq60UteZC0c4uoOOssgQRWMBaUQoc15ZWzPSCeTvP5ZqgEpY1HHVbuEQEiLx0Kp56r75SUwn/yneIYgwvLV8pgwJAJCI6naSkh0kXwWI2ibkMdCoEXZFaWJRC8LwzTz81/sxzXgx333fQGLOKB4A8T20cEWsvPwCuR45TzudzX7zfS6ctXFImnRKtc4SEWTk6Wlp++Tvfe+O3v2oVy+VyeW7mopdIKMdxfE/CyG4YVsODEJvLakSCEAvLs0/85Z2DXzKVFTQWjO0m7akD6UUQ0dQaL33moZlXX04mBgCxf3gkDu3E0bcXJ6fm8ufzh48Upi44CV+EL3MIReLForW28uaRiR8/RlqzcDf53CHtha2j9NFHfjJ3+FAiOSTWGhv1Dg4phMKFC3P5ifn8RBjHxdfeuPjsC24uR44jzGKt8r3WYqE2MZUaHZ1/8m8rZ/LKcYTth0p7YdaOV56cOv+bP/rOgMRxGAXpVG5w40Z03EQmq12tXUcphUpP/P6ps798PCguqYRPCV8ALj73Qm7D5pGxA73Dmwt/+jsBfuhKzawA5p4/FIZlz+szUbRxy7ZtN+1sLhW06w3v3FPInzZhgIiAoHx/4dBrpSNv9+65eXBsb2t+QdeN098//86R3PAmyM+GzYZOJIQZ1uxsa/WydhBr+SlAAYRdB24Z2bJ14b33iufOZtMpQcUmQlKXZouTydggqJ3O64ZplksC0igV2ZpqYY5N3BjP99y2n8WsrSTXzjIEADbGSHzD7jGl9bkT75JScWxAwE0mE739V8+2YSgg2c1b0NXVxdlaYR4ASDsivHRqvPr6EQQQ7rBqa9chQQCdTacw2zs4eOzQK8aYkdHR7WP7SJGbTEeNWrBSvcyM7MjGZP8AICKSl86YVqsdORAg16kfOykAHaXI2lkGAJDaviWT6AWAKAzjKBw//JYBSPUPlibPFc+dbcsdtiY9OJweGq4XFhfHj0eNenpgmO1qURYRdJ3muSkTh6g75PWadYjQAPTdNub1ZT3P/9jYXs/zG/Xau2+9Xpye7BvdTvpSgAXcdDqoVlfmLgJgrbDg9/Qo1728dUTHiRaKUXEJUYvI2nXoAw2JDMc9N980cPv+8sVZUurWuz81MDzCIMWFBVIa27ILAInqhcU4aCnPRaK41URS6aERG0WACCKolF2pR/NFbLfFNZdsTRJZq7U7+o0vh/X6ySOHJ8+cunHfgXQ6W65U5s6MIwgAgggShbWVemEeSQmz9jwQSQ+NZDdsEmtFBIk4jKKFYnsJrx0QKmVM1H/wrsZ1Iwjh3MxMuVjYNLojjINCqXQ1Q5EIlQYRtja3cUuzXCrmT2c2bBzetUe7roiItXGxBNBBM3ajh4RZ9j36A793UDCyzCyMIEFsyvWGoiuYhJmt7d9xg5/rqS3Mx836/PFjJgx7tmwTtgBgKjWBDu46d3skMibquX77nU/+giVu1Wt9Q8O+l0SASqNZabQUEQCICGk9smvMSSRMGDi+LyzWmpW5i8KMRABgm62O7rrS1KgoCltb77/n7id+PXP+VNCo79i125pYEZVq9eVanRAJEREbpeLiqRONpWJuy6iXyfZu3e4kk6Wp84gEAGLbEmotX90eNqBWYdi64auf16nEa1/5lrQi7afEWkIsN5phbPoyKRexvjiPWtcW5rxMdmjn7mZpKdU/6CSS1fmLAIBKdXTUSQ9dXSW1CsLmtgc+e+8/ns3t3RkExbagVkTNKJpbrpRqdUZSRIhYmZk2QbA8PbE0cTY1METaARGVTXejh9ZhqHUQtvr277n39Wf3fvdh0BIGyyKiHQcQq83WXGm5WF0JYmOikAgT6QwhhtUKipBW7qYRAFi726/7dIK0iuMAfeeWn37/028+t+MLDwraIChxHCmlQKtGbObK5Zb2wigqlEq1Wr0wM9Vq1E02k71jv5VVgn/gb26YcL2YANpakh0vQQBLx45PPvHn2Wdeqk/NWAgQEEA54CFRxCECMETaSXz88Z9f99ADcRSgWhNQ/doAtVExA4Dj+AQQ1FbKx8fLR09Ujp+uT1wIFpdMs0Vauf09vbfuuf5rDw3csjeKg7XD0wYUrA/E6q6x3SEFAMSyCJPrasdve7NgbRBwFCOhTqcc0AwQx62OaKD7fZmNjY1iayxbK5aZWVhApL0JbSNcvZBIE2lNWiERBhEias/VntuNr64AsbVBrRGsNEwY2dgyW7GyGqtLeNqGiKt3RCQkIuVo7bt+NkVaKersrovzIQAk0r7rMivXYWPZWmYB5naAAGS1X14FBoiIkJQirZSrte8iUVe+al1ySEREhC/feTU2lyC1Aa1CQgQERFptKNQe6eocretzamy/utvp12wfuT9f/gWeJoPIDVps2gAAAABJRU5ErkJggg==">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--ink:#4a2a3f;--mut:#a07890}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background:linear-gradient(165deg,#ffffff,#fff5f9 38%,#fff0f6 68%,#ffffff);background-attachment:fixed;min-height:100vh;padding-bottom:92px}
+header{display:flex;align-items:center;gap:12px;padding:16px 18px 6px}
+h1{margin:0;font-size:25px;background:linear-gradient(90deg,#d977a8,#e07bb0,#f29cc3);-webkit-background-clip:text;background-clip:text;color:transparent}h1 small{display:block;font-size:12px;font-weight:600;color:var(--mut);-webkit-text-fill-color:var(--mut)}
+main{padding:10px 16px;max-width:720px;margin:auto}
+.card{background:#fff;border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 6px 18px #e8a0c42b;border-left:7px solid var(--c,#e9a3c4)}
+.hero{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#fbdbe9,#f9d0e2 55%,#fde4ef)}
+.ring{--p:0;--c:#e58bb4;width:80px;height:80px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),#fff 0);display:grid;place-items:center;flex:none}
+.ring b{width:calc(100% - 16px);height:calc(100% - 16px);border-radius:50%;background:#fff;display:grid;place-items:center;font-size:15px}
+button{font:inherit;border:0;border-radius:16px;padding:11px 18px;background:linear-gradient(135deg,#e58bb4,#f2b3cf);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 4px 10px #e58bb444}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:99px;font-size:12px;font-weight:700}
+.ch{border-radius:22px;margin:12px 0;overflow:hidden;box-shadow:0 6px 18px #e8a0c42b}
+.hd{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer}
+.ic{width:44px;height:44px;border-radius:15px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 3px 8px #0000001a}
+.ic svg{width:26px;height:26px;fill:none;stroke:var(--c);stroke-width:1.900;stroke-linecap:round;stroke-linejoin:round}
+.grow{flex:1;min-width:0}.bar{height:8px;border-radius:9px;background:#ffffffb8;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c);border-radius:9px}
+.tp{display:flex;gap:10px;align-items:center;padding:10px 16px;background:#fff;border-top:1px solid #e58bb414}
+.tp input{width:20px;height:20px;accent-color:var(--c);flex:none}.tp span{flex:1}.tp small{color:var(--mut)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal i{font-style:normal;text-align:center;font-size:11px;font-weight:800;color:#fff;border-radius:10px;padding:6px 0}
+.dy{border-radius:12px;min-height:60px;padding:4px 2px;text-align:center;cursor:pointer;border:2px solid transparent;font-size:15px;font-weight:700;display:flex;flex-direction:column;align-items:center}
+.dy small{font-size:10px;color:#8f6a80;font-weight:600}.dy.t{border-color:#d977a8}.dy.s{outline:3px solid #4a2a3f}
+.pd{display:flex;gap:2px;margin-top:2px}.pd u{width:7px;height:7px;border-radius:50%}
+input[type=search],select,input[type=number]{width:100%;padding:12px 14px;border-radius:16px;border:2px solid #f6d3e4;font:inherit;background:#fff;color:var(--ink)}
+.row{display:flex;gap:10px;align-items:center;margin:8px 0}.row>*{flex:1}
+.seg button{background:#fff;color:#c04d8a;box-shadow:none;border:2px solid #f6d3e4}.seg button.on{background:linear-gradient(135deg,#e07bb0,#e58bb4);color:#fff;border-color:transparent}
+.clock{font-size:46px;font-weight:800;text-align:center;letter-spacing:2px;margin:10px 0;background:linear-gradient(90deg,#d977a8,#e07bb0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.donut{width:150px;height:150px;border-radius:50%;flex:none;display:grid;place-items:center}.donut b{width:96px;height:96px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.sr{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px dashed #f6d3e4;font-size:14px}.sr input{width:70px;flex:none;padding:6px 8px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#fffffff2;padding:8px 6px;padding-bottom:max(8px,env(safe-area-inset-bottom,0px));box-shadow:0 -6px 18px #e8a0c42b;border-radius:22px 22px 0 0}
+nav button{background:none;box-shadow:none;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;padding:6px 8px}
+nav button svg{width:23px;height:23px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{background:var(--b);color:var(--c)}
+@media print{nav,button,input[type=search]{display:none}body{background:#fff}}
+body{background:#fff}
+.card{border:1px solid #fbd9e8;border-top:5px solid var(--c,#ec6fa5);box-shadow:0 6px 18px #f0a0c426}
+.hero{background:linear-gradient(135deg,#ffe3ef,#fff3f8)}
+.ch{border:1px solid #fbd9e8;box-shadow:0 4px 14px #f0a0c41f}
+nav{left:10px;right:10px;bottom:max(8px,env(safe-area-inset-bottom,0px));padding:8px 6px;border-radius:30px;background:#fff;border:1px solid #fbd9e8;box-shadow:0 8px 28px #e56fa640}
+nav button{padding:2px 4px;gap:3px;font-size:11px;font-weight:700;background:none;border-radius:18px;color:#a07890}
+nav button svg{width:46px;height:36px;padding:7px 11px;border-radius:16px;background:var(--b);stroke:var(--c)}
+nav button.on{background:none;color:var(--c)}
+nav button.on svg{background:linear-gradient(135deg,var(--c),#f6a9c9);stroke:#fff;box-shadow:0 4px 10px #e56fa655}
+body{padding-bottom:118px}
+h1{background:linear-gradient(90deg,#e0508f,#9b6fd6 60%,#8a1f45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{background:linear-gradient(135deg,#ffe3ef,#f1e8fd 60%,#fff4c8)}
+.dy.t{border-color:#8a1f45}
+.card b{color:#5a1630}
+body{background:radial-gradient(circle at 6% 3%,#ffdcec 0,transparent 30%),radial-gradient(circle at 96% 9%,#d8f5e4 0,transparent 28%),radial-gradient(circle at 92% 58%,#fff1bd 0,transparent 26%),radial-gradient(circle at 4% 72%,#ece2fb 0,transparent 30%),radial-gradient(circle at 70% 100%,#d8f5e4 0,transparent 30%),#fff;background-attachment:fixed}
+h1{background:linear-gradient(90deg,#e0508f,#9b6fd6 55%,#2fb877);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{background:linear-gradient(135deg,#ffe0ee,#efe6fb 40%,#d9f5e5 70%,#fff3c2)}
+.hero .ring{--c:#3fb97f}
+button[data-a="start"],button[data-a="pause"]{background:linear-gradient(135deg,#2fb877,#7fdc9f);box-shadow:0 4px 10px #2fb87744}
+.card{box-shadow:0 8px 22px #9b6fd62b;animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(.97);opacity:.6}100%{transform:none;opacity:1}}
+.tp input{width:22px;height:22px}
+nav button.on svg{box-shadow:0 5px 12px #2fb87744}
+body{background:radial-gradient(circle at 6% 3%,#fff1f7 0,transparent 26%),radial-gradient(circle at 96% 9%,#f0fbf5 0,transparent 24%),radial-gradient(circle at 92% 58%,#fffbe8 0,transparent 22%),radial-gradient(circle at 4% 72%,#f8f3fd 0,transparent 26%),#fff;background-attachment:fixed}
+.card{box-shadow:0 6px 18px #9b6fd61f}
+body{background:linear-gradient(180deg,#fff 0%,#fff7fa 50%,#ffeff5 100%);background-attachment:fixed}
+.hero.welcome{background:#fff url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Cpath transform=%22translate%2818 20%29 rotate%28-15%29 scale%280.9166666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f6a6c6%22 opacity=%220.75%22/%3E%3Cpath transform=%22translate%2862 14%29 rotate%2812%29 scale%280.5833333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.7%22/%3E%3Cpath transform=%22translate%28104 30%29 rotate%2818%29 scale%280.8333333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f8bcd6%22 opacity=%220.8%22/%3E%3Cpath transform=%22translate%2836 58%29 rotate%28-8%29 scale%280.5%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.65%22/%3E%3Cpath transform=%22translate%2884 66%29 rotate%28-12%29 scale%281.0%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f29bbd%22 opacity=%220.7%22/%3E%3Cpath transform=%22translate%2812 96%29 rotate%2814%29 scale%280.6666666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23d62f4f%22 opacity=%220.6%22/%3E%3Cpath transform=%22translate%2856 104%29 rotate%28-18%29 scale%280.8333333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f8bcd6%22 opacity=%220.8%22/%3E%3Cpath transform=%22translate%28108 108%29 rotate%2810%29 scale%280.5416666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.65%22/%3E%3Cpath transform=%22translate%2870 40%29 rotate%280%29 scale%280.375%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f6a6c6%22 opacity=%220.8%22/%3E%3C/svg%3E") center/130px 130px;border-top-color:#e0508f}
+.hero.welcome .ring{--c:#e0508f}
+.hero.welcome{position:relative;overflow:hidden}
+.hero.welcome::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#ffffff8c;pointer-events:none}
+.hero.welcome>*{position:relative;z-index:1}
+.hero.welcome>div:last-child{flex:1;background:#fffffff2;border-radius:16px;padding:10px 14px;box-shadow:0 2px 10px #e0508f1f}
+.hero.welcome b{color:#4a2a3f}
+.hero.welcome{background:#fff;border-top-color:#e0508f}
+.hero.welcome::after{display:none}
+.hero.welcome>div:last-child{background:none;box-shadow:none;padding:0}
+body{background:linear-gradient(#ffffffa6,#ffffffa6),url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Cpath transform=%22translate%2818 20%29 rotate%28-15%29 scale%280.9166666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f6a6c6%22 opacity=%220.75%22/%3E%3Cpath transform=%22translate%2862 14%29 rotate%2812%29 scale%280.5833333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.7%22/%3E%3Cpath transform=%22translate%28104 30%29 rotate%2818%29 scale%280.8333333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f8bcd6%22 opacity=%220.8%22/%3E%3Cpath transform=%22translate%2836 58%29 rotate%28-8%29 scale%280.5%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.65%22/%3E%3Cpath transform=%22translate%2884 66%29 rotate%28-12%29 scale%281.0%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f29bbd%22 opacity=%220.7%22/%3E%3Cpath transform=%22translate%2812 96%29 rotate%2814%29 scale%280.6666666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23d62f4f%22 opacity=%220.6%22/%3E%3Cpath transform=%22translate%2856 104%29 rotate%28-18%29 scale%280.8333333333333334%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f8bcd6%22 opacity=%220.8%22/%3E%3Cpath transform=%22translate%28108 108%29 rotate%2810%29 scale%280.5416666666666666%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23e0364f%22 opacity=%220.65%22/%3E%3Cpath transform=%22translate%2870 40%29 rotate%280%29 scale%280.375%29 translate%28-12 -12%29%22 d=%22M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z%22 fill=%22%23f6a6c6%22 opacity=%220.8%22/%3E%3C/svg%3E") center top/130px 130px,#fff;background-attachment:fixed}
+</style></head><body>
+<header><img alt="" width="58" height="58" style="border-radius:19px;box-shadow:0 6px 16px #e0508f33;border:1px solid #fbe3ee" src="data:image/jpeg;base64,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">
+<h1>Dr. Heba Journey<small>Internal Medicine Residency</small></h1></header>
+<main id="app"></main>
+<nav>
+<button data-t="today" style="--c:#ec5f9c;--b:#fde3ee"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.500 4.500 0 0 1 8-2.500A4.500 4.500 0 0 1 20 10c0 6-8 11-8 11z"/></svg>Today</button>
+<button data-t="syl" style="--c:#9b6fd6;--b:#efe6fb"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/></svg>Syllabus</button>
+<button data-t="cal" style="--c:#e0a010;--b:#fff4cc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Calendar</button>
+<button data-t="timer" style="--c:#2fa86f;--b:#dcf5e8"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timer</button>
+<button data-t="stats" style="--c:#8a1f45;--b:#f6dde6"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</button>
+</nav>
+<script>
+const R=[
+["14","Infectious disease","#ff6f91","#ffe0e6","M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3",`Clinical examination of patients with infectious disease 300
+Presenting problems in infectious diseases 302
+Fever 302
+Positive blood culture 304
+Sepsis 306
+Acute diarrhoea and vomiting 308
+Infection in particular settings 310
+Infection in the injection drug-user 310
+Infections acquired in the tropics 312
+Infections in adolescence 315
+Infections in pregnancy 315
+Infections in the immunocompromised host 315
+Viral infections 319
+HIV 319
+Clinical examination in HIV 319
+Epidemiology 320
+Virology and transmission 320
+Diagnosis and investigations 321
+Monitoring 322
+Clinical staging 323
+Presenting problems in HIV infection 324
+Prevention of opportunistic infections 332
+Prevention of HIV 334
+Systemic viral infections with exanthem 335
+Systemic viral infections without exanthem 339
+Viral infections of the skin 346
+Gastrointestinal viral infections 348
+Respiratory viral infections 348
+Viral infections with neurological involvement 352
+Viral infections with rheumatological involvement 353
+Prion diseases 353
+Bacterial infections 353
+Bacterial infections of the skin, soft tissues and bones 353
+Systemic bacterial infections 356
+Gastrointestinal bacterial infections 363
+Respiratory bacterial infections 367
+Mycobacterial infections 368
+Rickettsial and related intracellular bacterial infections 371
+Chlamydial infections 373
+Protozoal infections 373
+Systemic protozoal infections 374
+Gastrointestinal protozoal infections 385
+Infections caused by helminths 387
+Intestinal human nematodes 387
+Tissue-dwelling human nematodes 389
+Zoonotic nematodes 392
+Trematodes (flukes) 393
+Cestodes (tapeworms) 396
+Ectoparasites 398
+Fungal infections 398
+Superficial mycoses 398
+Subcutaneous mycoses 399
+Systemic mycoses 399`],
+["16","Cardiology","#ff8a5c","#ffe5d6","M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z",`Clinical examination of the cardiovascular system 422
+Functional anatomy and physiology 424
+Anatomy 424
+Physiology 425
+Investigation of cardiovascular disease 427
+Electrocardiogram 427
+Cardiac biomarkers 429
+Chest X-ray 429
+Echocardiography 430
+Computed tomography 431
+Magnetic resonance imaging 432
+Cardiac catheterisation 432
+Electrophysiology 433
+Radionuclide imaging 433
+Presenting problems in cardiovascular disease 433
+Chest discomfort on exertion 434
+Severe prolonged chest discomfort 434
+Breathlessness 434
+Syncope 435
+Palpitation 435
+Cardiac arrest 435
+Abnormal heart sounds 436
+Heart failure 438
+Cardiac arrhythmias 444
+Principles of management of cardiac arrhythmias 455
+Anti-arrhythmic drugs 455
+Non-pharmacological treatments 458
+Coronary artery disease 460
+Angina pectoris 463
+Acute coronary syndrome 468
+Non-cardiac surgery in patients with heart disease 476
+Peripheral arterial disease 476
+Diseases of the aorta 479
+Aortic aneurysm 479
+Aortic dissection 479
+Aortitis 481
+Marfan syndrome 481
+Coarctation of the aorta 481
+Hypertension 481
+Diseases of the heart valves 487
+Rheumatic heart disease 487
+Mitral valve disease 489
+Aortic valve disease 494
+Tricuspid valve disease 497
+Pulmonary valve disease 498
+Prosthetic valves 498
+Infective endocarditis 498
+Congenital heart disease 503
+Diseases of the myocardium 509
+Myocarditis 509
+Cardiomyopathy 510
+Cardiac tumours 512
+Diseases of the pericardium 513`],
+["17","Respiratory medicine","#4fb3f6","#def2ff","M12 4v9M12 13c-1-1-3-2-4-2-3 0-4 4-4 7 0 1.500 1 2 2.500 2 2 0 3.500-1 5.500-4M12 13c1-1 3-2 4-2 3 0 4 4 4 7 0 1.500-1 2-2.500 2-2 0-3.500-1-5.500-4",`Clinical examination of the respiratory system 518
+Functional anatomy and physiology 520
+Investigation of respiratory disease 522
+Imaging 522
+Endoscopic examination 524
+Microbiological investigations 525
+Immunological and serological tests 525
+Cytology and histopathology 525
+Respiratory function testing 525
+Presenting problems in respiratory disease 527
+Cough 527
+Breathlessness 528
+Chest pain 529
+Finger clubbing 529
+Haemoptysis 530
+Incidental pulmonary nodule 531
+Pleural effusion 531
+Respiratory failure 535
+Obstructive pulmonary diseases 537
+Asthma 537
+Chronic obstructive pulmonary disease 542
+Bronchiectasis 547
+Cystic fibrosis 548
+Infections of the respiratory system 550
+Upper respiratory tract infection 550
+Pneumonia 551
+Tuberculosis 556
+Respiratory diseases caused by fungi 564
+Tumours of the bronchus and lung 567
+Primary tumours of the lung 567
+Secondary tumours of the lung 572
+Tumours of the mediastinum 572
+Interstitial and infiltrative pulmonary diseases 573
+Diffuse parenchymal lung disease 573
+Lung diseases due to systemic inflammatory disease 578
+Pulmonary eosinophilia and vasculitides 579
+Lung diseases due to irradiation and drugs 580
+Rare interstitial lung diseases 581
+Occupational and environmental lung disease 581
+Occupational airway disease 581
+Pneumoconiosis 582
+Lung diseases due to organic dusts 583
+Asbestos-related lung and pleural diseases 585
+Occupational lung cancer 586
+Pulmonary vascular disease 586
+Pulmonary embolism 586
+Pulmonary hypertension 588
+Diseases of the upper airway 589
+Diseases of the nasopharynx 589
+Sleep-disordered breathing 590
+Laryngeal disorders 592
+Tracheal disorders 592
+Pleural disease 593
+Diseases of the diaphragm and chest wall 594
+Disorders of the diaphragm 594
+Deformities of the chest wall 595`],
+["18","Nephrology and urology","#7c8cff","#e3e7ff","M12 3c3.500 4.500 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2.500-6.500 6-11z",`Clinical examination of the kidney and urinary tract 598
+Functional anatomy and physiology 600
+Investigation of renal and urinary tract disease 602
+Glomerular filtration rate 602
+Urine investigations 603
+Blood tests 604
+Imaging 605
+Renal biopsy 606
+Presenting problems in renal and urinary tract disease 607
+Oliguria/anuria 607
+Polyuria 607
+Frequency 608
+Nocturia 608
+Urinary incontinence 608
+Abdominal pain 608
+Dysuria 608
+Oedema 608
+Hypertension 609
+Haematuria 609
+Proteinuria 610
+Glomerular diseases 612
+Glomerulonephritis 612
+Tubulo-interstitial diseases 618
+Isolated defects of tubular function 620
+Cystic diseases of the kidney 620
+Renal vascular diseases 621
+Renal artery stenosis 621
+Acute renal infarction 622
+Diseases of small intrarenal vessels 623
+Renal involvement in systemic conditions 624
+Acute kidney injury 625
+Chronic kidney disease 629
+Renal replacement therapy 634
+Conservative treatment 634
+Haemodialysis 635
+Haemofiltration 636
+Peritoneal dialysis 637
+Renal transplantation 637
+Renal disease in pregnancy 638
+Renal disease in adolescence 640
+Drugs and the kidney 640
+Drug-induced renal disease 640
+Prescribing in renal disease 640
+Infections of the urinary tract 640
+Urolithiasis 644
+Diseases of the collecting system and ureters 645
+Congenital abnormalities 645
+Retroperitoneal fibrosis 647
+Tumours of the kidney and urinary tract 648
+Urinary incontinence 649
+Prostate disease 650
+Testicular tumours 652
+Erectile dysfunction 653`],
+["20","Endocrinology","#b66cf0","#f1e2ff","M12 7c-4-3-9 0-8 5s6 4 8 1c2 3 7 4 8-1s-4-8-8-5z",`Clinical examination in endocrine disease 690
+An overview of endocrinology 692
+Functional anatomy and physiology 692
+Endocrine pathology 693
+Investigation of endocrine disease 693
+Presenting problems in endocrine disease 693
+The thyroid gland 694
+Functional anatomy, physiology and investigations 694
+Presenting problems in thyroid disease 694
+Autoimmune thyroid disease 702
+Transient thyroiditis 705
+Iodine-associated thyroid disease 705
+Simple and multinodular goitre 706
+Thyroid neoplasia 707
+Congenital thyroid disease 708
+The reproductive system 709
+Functional anatomy, physiology and investigations 709
+Presenting problems in reproductive disease 709
+Polycystic ovary syndrome 714
+Turner syndrome 716
+Klinefelter syndrome 717
+The parathyroid glands 717
+Functional anatomy, physiology and investigations 717
+Presenting problems in parathyroid disease 717
+Primary hyperparathyroidism 719
+Familial hypocalciuric hypercalcaemia 720
+Hypoparathyroidism 720
+The adrenal glands 721
+Functional anatomy and physiology 721
+Presenting problems in adrenal disease 722
+Primary hyperaldosteronism 728
+Phaeochromocytoma and paraganglioma 730
+Congenital adrenal hyperplasia 730
+The endocrine pancreas and gastrointestinal tract 731
+Presenting problems in endocrine pancreas disease 731
+Gastroenteropancreatic neuroendocrine tumours 732
+The hypothalamus and the pituitary gland 733
+Functional anatomy, physiology and investigations 733
+Presenting problems in hypothalamic and pituitary disease 734
+Prolactinoma 738
+Acromegaly 739
+Craniopharyngioma 740
+Arginine vasopressin deficiency and resistance (diabetes insipidus) 740
+Disorders affecting multiple endocrine glands 742
+Multiple endocrine neoplasia 742
+Autoimmune polyendocrine syndromes 742
+Endocrine effects of cancer immunotherapy 742`],
+["21","Diabetes mellitus","#ffa62b","#ffeccf","M4 20l8-8M14 5l5 5M11 8l5 5M17 3l4 4M7 17l-3 3M10 14l-1 1",`Clinical examination of people with diabetes 746
+Functional anatomy and physiology 748
+Investigations 751
+Establishing the diagnosis of diabetes 755
+Aetiology and pathogenesis of diabetes 755
+Presenting problems in diabetes 763
+Hyperglycaemia 763
+Diabetic ketoacidosis 764
+Hyperglycaemic hyperosmolar state 766
+Hypoglycaemia 768
+Management of diabetes 770
+Education, diet and lifestyle 773
+Glucose-lowering agents 776
+Insulin therapy 781
+Transplantation 786
+Management of diabetes in special situations 786
+Complications of diabetes 791
+Life expectancy/mortality 791
+Infections and diabetes 792
+Diabetic eye disease 792
+Diabetic kidney disease 792
+Metabolic dysfunction–associated steatotic liver disease (MASLD) 794
+Diabetic neuropathy 794
+Diabetic foot disease 796
+Skin and rheumatological complications of diabetes 797`],
+["22","Gastroenterology","#e0b400","#fff4c6","M8 3v6c0 3-4 4-4 8a4 4 0 0 0 8 0c0-3 2-3 4-3a4 4 0 0 0 0-8h-4",`Clinical examination of the gastrointestinal tract 800
+Functional anatomy and physiology 802
+Oesophagus, stomach and duodenum 802
+Small intestine 803
+Pancreas 806
+Colon 806
+Intestinal microbiota 806
+Control of gastrointestinal function 806
+Gut hormones 807
+Investigation of gastrointestinal disease 807
+Imaging 807
+Tests of infection 811
+Tests of function 812
+Radioisotope tests 813
+Gut hormone testing 813
+Presenting problems in gastrointestinal disease 813
+Dysphagia 813
+Dyspepsia 814
+Heartburn and regurgitation 814
+Vomiting 815
+Gastrointestinal bleeding 815
+Diarrhoea 818
+Malabsorption 819
+Weight loss 819
+Constipation 821
+Abdominal pain 822
+Disorders of the mouth and salivary glands 823
+Disorders of the oesophagus 824
+Gastro-oesophageal reflux disease 824
+Tumours of the oesophagus 827
+Perforation of the oesophagus 829
+Oesophageal motility disorders 829
+Disorders of the stomach and duodenum 830
+Gastritis 830
+Peptic ulcer disease 831
+Tumours of the stomach 835
+Gastric motility disorders 837
+Disorders of the small intestine 837
+Disorders causing malabsorption 837
+Miscellaneous disorders of the small intestine 842
+Adverse food reactions 843
+Infections of the small intestine 843
+Tumours of the small intestine 843
+Small intestine motility disorders 843
+Disorders of the colon and rectum 844
+Colorectal polyps 844
+Colorectal cancer 845
+Diverticulosis 850
+Colonic motility disorders 851
+Anorectal disorders 852
+Inflammatory bowel disease 853
+Functional bowel disorders 865
+Functional dyspepsia 865
+Functional causes of vomiting 865
+Irritable bowel syndrome 865
+Ischaemic gut injury 867
+Diseases of the pancreas 868
+Acute pancreatitis 868
+Chronic pancreatitis 871
+Congenital abnormalities affecting the pancreas 873
+Tumours of the pancreas 873
+Diseases of the peritoneal cavity 875
+Peritonitis 875
+Tumours 875
+Other disorders 875`],
+["23","Hepatology","#3fbf62","#dcf7d8","M3 11c0-4 4-6 9-6s9 2 9 6c0 5-5 8-9 8-2 0-3-1-4-2-3 0-5-2-5-6z",`Clinical examination of the abdomen for liver and biliary disease 878
+Functional anatomy and physiology 880
+Applied anatomy 880
+Hepatic function 882
+Investigation of liver and hepatobiliary disease 883
+Liver blood biochemistry 884
+Haematological tests 885
+Immunological tests 885
+Imaging 885
+Non-invasive markers of hepatic fibrosis 887
+Histological examination 887
+Presenting problems in liver disease 887
+Abnormal liver function tests 887
+Jaundice 888
+Acute liver failure 890
+Hepatomegaly 893
+Ascites 894
+Hepatic encephalopathy 896
+Variceal bleeding 897
+Cirrhosis 897
+Acute-on-chronic liver failure 900
+Portal hypertension 900
+Infections and the liver 903
+Viral hepatitis 903
+HIV infection and the liver 910
+Liver abscess 910
+Steatotic liver disease 910
+Alcohol-related liver disease 912
+Metabolic dysfunction–associated steatotic liver disease 915
+Metabolic and alcohol-associated steatotic liver disease (Met-ALD) 916
+Autoimmune liver and biliary disease 916
+Autoimmune hepatitis 916
+Primary biliary cholangitis 917
+Primary sclerosing cholangitis 918
+IgG4-associated cholangitis 920
+Liver tumours and other focal liver lesions 920
+Primary malignant tumours 920
+Secondary malignant tumours 923
+Benign tumours 923
+Drugs and the liver 924
+Drug-induced liver injury 924
+Inherited liver diseases 925
+Haemochromatosis 925
+Wilson disease 926
+Alpha-1-antitrypsin deficiency 927
+Gilbert syndrome 927
+Vascular liver disease 928
+Hepatic arterial disease 928
+Portal venous disease 928
+Hepatic venous disease 928
+Pregnancy and the liver 929
+Intercurrent and pre-existing liver disease 930
+Pregnancy-associated liver disease 930
+Liver transplantation 930
+Indications and contraindications 930
+Complications 931
+Prognosis 931
+Cholestatic and biliary disease 931
+Chemical cholestasis 931
+Progressive familial intrahepatic cholestasis 931
+Benign recurrent intrahepatic cholestasis 932
+Intrahepatic biliary disease 932
+Extrahepatic biliary disease 932
+Secondary biliary cirrhosis 932
+Gallstones 933
+Cholecystitis 934
+Choledocholithiasis 935
+Tumours of the gallbladder and bile duct 936
+Miscellaneous biliary disorders 937`],
+["24","Haematology and transfusion medicine","#ee5a78","#ffdce2","M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11zM9 15a3 3 0 0 0 3 3",`Clinical examination in blood disease 942
+Functional anatomy and physiology 944
+Haematopoiesis 944
+Blood cells and their functions 944
+Haemostasis 947
+Investigation of diseases of the blood 950
+The full blood count 950
+Blood film examination 950
+Bone marrow examination 950
+Investigation of coagulation 950
+Presenting problems in blood disease 952
+Anaemia 952
+High haemoglobin 953
+Leucopenia (low white cell count) 953
+Leucocytosis (high white cell count) 955
+Lymphadenopathy 955
+Splenomegaly 957
+Bleeding 957
+Thrombocytopenia (low platelet count) 958
+Thrombocytosis (high platelet count) 958
+Pancytopenia 959
+Infection 959
+Principles of management of haematological disease 959
+Blood components and transfusion 959
+Anti-cancer drugs 963
+Haematopoietic stem cell transplantation 966
+Gene therapy 968
+Anticoagulant and antithrombotic therapy 968
+Anaemias 971
+Iron deficiency anaemia 971
+Anaemia of chronic disease 973
+Megaloblastic anaemia 974
+Haemolytic anaemia 976
+Haemoglobinopathies 981
+Sickle-cell disorder 981
+Other abnormal haemoglobins 983
+Thalassaemias 983
+Haematological malignancies 984
+Leukaemias 984
+Lymphomas 994
+Paraproteinaemias 1000
+Aplastic anaemia 1004
+Myeloproliferative neoplasms 1004
+Bleeding disorders 1005
+Disorders of primary haemostasis 1005
+Coagulation disorders 1006
+Thrombotic disorders 1010
+Venous thromboembolic disease (venous thromboembolism) 1010
+Inherited and acquired thrombophilia and prothrombotic states 1012`],
+["25","Rheumatology and bone disease","#26b8a0","#d6f5ef","M7 4a2.500 2.500 0 0 0-2 4 2.500 2.500 0 0 0 3 3l5 5a2.500 2.500 0 0 0 3 3 2.500 2.500 0 0 0 4-2 2.500 2.500 0 0 0-4-2l-5-5a2.500 2.500 0 0 0-3-3A2.500 2.500 0 0 0 7 4z",`Clinical examination of the musculoskeletal system 1016
+Functional anatomy and physiology 1018
+Bone 1018
+Joints 1020
+Skeletal muscle 1021
+Investigation of musculoskeletal disease 1021
+Joint aspiration 1021
+Imaging 1021
+Blood tests 1023
+Tissue biopsy 1025
+Electromyography 1025
+Presenting problems in musculoskeletal disease 1025
+Monoarthritis 1025
+Polyarthritis 1026
+Fracture 1027
+Generalised musculoskeletal pain 1028
+Muscle weakness 1028
+Regional musculoskeletal pain 1029
+Principles of management 1033
+Education and lifestyle interventions 1033
+Non-pharmacological interventions 1033
+Pharmacological treatment 1035
+Osteoarthritis 1040
+Crystal-induced arthritis/disease 1044
+Fibromyalgia 1050
+Bone and joint infections 1050
+Rheumatoid arthritis 1052
+Juvenile idiopathic arthritis 1058
+Spondyloarthritides 1059
+Axial spondyloarthritis 1059
+Reactive arthritis 1062
+Psoriatic arthritis 1062
+Enteropathic (spondylo)arthritis 1064
+Autoimmune connective tissue diseases 1064
+Vasculitis 1070
+Diseases of bone 1075
+Osteoporosis 1075
+Osteomalacia, rickets and vitamin D deficiency 1081
+Paget disease of bone 1084
+Other bone diseases 1085
+Bone and joint tumours 1087
+Rheumatological involvement in other diseases 1088
+Miscellaneous conditions 1089`],
+["27","Neurology and stroke medicine","#8a6cf5","#e7e0ff","M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1",`Clinical examination of the nervous system 1150
+Functional anatomy and physiology 1152
+Cells of the nervous system 1152
+Generation and transmission of the nervous impulse 1153
+Functional anatomy of the nervous system 1153
+Localising lesions in the central nervous system 1159
+Investigation of neurological disease 1159
+Neuroimaging 1160
+Neurophysiological testing 1161
+Presenting problems in neurological disease 1167
+Headache and facial pain 1167
+Dizziness, blackouts and ‘funny turns’ 1168
+Status epilepticus 1168
+Coma 1168
+Delirium 1168
+Amnesia 1169
+Weakness 1169
+Sensory disturbance 1171
+Abnormal movements 1172
+Abnormal perception 1174
+Altered balance and vertigo 1174
+Abnormal gait 1174
+Abnormal speech and language 1175
+Disturbance of smell 1176
+Visual disturbance and ocular abnormalities 1176
+Bulbar symptoms – dysphagia and dysarthria 1177
+Bladder, bowel and sexual disturbance 1178
+Personality change 1180
+Sleep disturbance 1180
+Psychiatric disorders 1180
+Headache syndromes 1180
+Functional neurological disorder 1183
+Stroke 1183
+Pathophysiology 1183
+Clinical features 1184
+Examination 1186
+Investigations 1188
+Management 1190
+Subarachnoid haemorrhage 1195
+Clinical features 1196
+Investigations 1196
+Management 1196
+Cerebral venous disease 1196
+Clinical features 1196
+Investigations and management 1196
+Epilepsy 1197
+Vestibular disorders 1203
+Disorders of sleep 1204
+Excessive daytime sleepiness (hypersomnolence) 1204
+Parasomnias 1204
+Neuro-inflammatory diseases 1205
+Paraneoplastic neurological disorders 1209
+Neurodegenerative diseases 1210
+Movement disorders 1210
+Ataxias 1213
+Tremor disorders 1214
+Dystonia 1214
+Hemifacial spasm 1214
+Motor neuron disease 1214
+Spinal muscular atrophy 1215
+Infections of the nervous system 1216
+Meningitis 1216
+Parenchymal viral infections 1220
+Parenchymal bacterial infections 1222
+Parenchymal parasitic infections 1224
+Diseases caused by bacterial toxins 1224
+Intracranial mass lesions and raised intracranial pressure 1226
+Raised intracranial pressure 1226
+Brain tumours 1227
+Paraneoplastic neurological disease 1230
+Hydrocephalus 1230
+Idiopathic intracranial hypertension 1231
+Head injury 1231
+Disorders of cerebellar function 1232
+Disorders of the spine and spinal cord 1232
+Cervical spondylosis 1232
+Lumbar spondylosis 1233
+Spinal cord compression 1234
+Intrinsic diseases of the spinal cord 1235
+Diseases of peripheral nerves 1235
+Entrapment neuropathy 1236
+Multifocal neuropathy 1236
+Polyneuropathy 1237
+Guillain–Barré syndrome 1238
+Chronic polyneuropathy 1238
+Brachial plexopathy 1238
+Lumbosacral plexopathy 1238
+Spinal root lesions 1239
+Diseases of the neuromuscular junction 1239
+Myasthenia gravis 1239
+Lambert–Eaton myasthenic syndrome 1240
+Diseases of muscle 1240
+Muscular dystrophies 1240
+Inherited metabolic myopathies 1241
+Acquired myopathies 1242`]];
+const PAL=[["#e0508f","#fde3ee"],["#3fb97f","#dcf5e8"],["#9b6fd6","#efe6fb"],["#f2b61f","#fff4cc"],["#7bcf5a","#e8f8dc"],["#ec6fa5","#fde8f1"],["#8a1f45","#f6dde6"],["#2fc4a8","#d9f6ef"],["#b48ae8","#f3ebfd"],["#f5c940","#fff7d6"],["#d4609c","#fbdcea"]];
+const D=R.map(([n,t,c,b,i,x],k)=>({n,t,c:PAL[k][0],b:PAL[k][1],i,l:x.split("\n").map(s=>{const j=s.lastIndexOf(" ");return[s.slice(0,j),s.slice(j).trim()]})}));
+let P={},S={},H=[],T={run:0,st:0,acc:0,mode:"up",gh:0,gm:0,ch:0,tp:-1,al:0};
+try{S=JSON.parse(localStorage.getItem("il2")||"{}");H=JSON.parse(localStorage.getItem("hs")||"[]");P=JSON.parse(localStorage.getItem("hp")||"{}");T=Object.assign(T,JSON.parse(localStorage.getItem("ht")||"{}"))}catch(e){}
+const sv=()=>{try{localStorage.setItem("il2",JSON.stringify(S));localStorage.setItem("hs",JSON.stringify(H));localStorage.setItem("ht",JSON.stringify(T));localStorage.setItem("hp",JSON.stringify(P))}catch(e){}};
+let tab="today",open=-1,q="",cy=new Date().getFullYear(),cm=new Date().getMonth(),sel=null,pc=0,pt=0,showDone=false,showSess=false,showDay=false,showAdd=false,showToday=false;
+const hf=(()=>{try{return new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"})}catch(e){return null}})();
+const hj=d=>{const o={day:"",month:"",year:""};try{hf.formatToParts(d).forEach(p=>{if(p.type=="relatedYear")o.year=p.value;else if(o[p.type]!==undefined)o[p.type]=p.value})}catch(e){}return o};
+const $=s=>document.querySelector(s);
+const sum=a=>a.reduce((x,y)=>x-(-y),0);
+const cnt=c=>sum(D[c].l.map((_,t)=>S[`${c}-${t}`]?1:0));
+const tot=sum(D.map(c=>c.l.length)),dn=()=>sum(D.map((_,i)=>cnt(i)));
+const pad=n=>String(n).padStart(2,"0");
+const hms=s=>`${pad(Math.floor(s/3600))}:${pad(Math.floor(s%3600/60))}:${pad(Math.floor(s%60))}`;
+const short=s=>s<60?`${Math.round(s)}s`:`${Math.floor(s/3600)}h ${pad(Math.floor(s%3600/60))}m`;
+const dk=d=>`${d.getFullYear()}-${pad(d.getMonth()-(-1))}-${pad(d.getDate())}`;const today=()=>dk(new Date());
+const secCh=c=>sum(H.filter(h=>h.ch==c).map(h=>h.sec));
+const secTp=(c,t)=>sum(H.filter(h=>h.ch==c&&h.tp==t).map(h=>h.sec));
+const name=h=>`${D[h.ch].t}${h.tp>=0?` · ${D[h.ch].l[h.tp][0]}`:""}`;
+const el=()=>T.run?T.acc-(-(Date.now()-T.st)):T.acc;
+const goal=()=>(T.gh*60-(-T.gm))*60;
+const ico=c=>`<div class="ic" style="--c:${D[c].c}"><svg viewBox="0 0 24 24"><path d="${D[c].i}"/></svg></div>`;
+const plist=(k,rm)=>(P[k]||[]).map(x=>{const[c,t]=x.split("-");return `<label class="tp" style="--c:${D[c].c};border-radius:12px;margin-top:8px"><input type="checkbox" data-k="${x}" ${S[x]?"checked":""}><span>${D[c].l[t][0]}<br><small>${D[c].t}</small></span><small>p. ${D[c].l[t][1]}</small>${rm?`<button data-rm="${k}|${x}" style="padding:5px 9px;background:#8a1f45">Remove</button>`:""}</label>`}).join("");
+function beep(){try{const a=new(window.AudioContext||window.webkitAudioContext)();[0,.4,.8,1.2].forEach(d=>{const o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.value=.25;o.start(a.currentTime-(-d));o.stop(a.currentTime-(-d)-(-.25))})}catch(e){}try{navigator.vibrate&&navigator.vibrate([300,150,300])}catch(e){}}
+function fin(sec){if(sec>=1)H.push({id:Date.now(),ch:T.ch,tp:T.tp,sec:Math.round(sec),day:today()});T.run=0;T.acc=0;T.al=0;sv()}
+function pick(){const a=[];D.forEach((c,i)=>c.l.forEach((_,t)=>{if(!S[`${i}-${t}`])a.push([i,t])}));return a.length?a[Math.floor(Date.now()/864e5)%a.length]:null}
+function row(c,t){const k=`${c}-${t}`,x=D[c],s=secTp(c,t);return `<label class="tp ${S[k]?"done":""}" style="--c:${x.c}"><input type="checkbox" data-k="${k}" ${S[k]?"checked":""}><span>${x.l[t][0]}${s?` <small style="color:${x.c}">· ${short(s)}</small>`:""}</span><small>p. ${x.l[t][1]}</small></label>`}
+function tick(){const e=el()/1000,g=goal();
+ if(T.run&&g>0&&e>=g&&!T.al){T.al=1;beep();if(T.mode=="down"){fin(g);render();return}}
+ const c=$("#clock");if(c){c.textContent=hms(T.mode=="down"&&g>0?Math.max(0,g-e):e)}
+ if(T.run)sv()}
+function render(){
+ const p=Math.round(dn()/tot*100),tdy=sum(H.filter(h=>h.day==today()).map(h=>h.sec));let h="";
+ document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t==tab));
+ if(tab=="today"){
+  h=`<div class="card hero welcome"><div class="ring" style="--p:${p}"><b>${p}%</b></div><div><b style="font-size:19px">Welcome, Dr. Heba</b><br><span style="color:var(--mut)">${dn()} of ${tot} topics done</span><br><span class="chip" style="background:#fff;color:#e58bb4;margin-top:6px">Studied today: ${short(tdy)}</span></div></div>`;
+  h+=`<div class="card" style="--c:#ec6fa5"><div class="row"><button data-tab="timer" style="background:linear-gradient(135deg,#2fb877,#7fdc9f)">Start studying</button><button data-tab="cal" style="background:linear-gradient(135deg,#9b6fd6,#c3a4f0)">Plan my days</button></div></div>`;
+  if((P[today()]||[]).length)h+=`<div class="card" style="--c:#f2b61f"><button data-vtd="${showToday?0:1}">${showToday?"Hide today's topics":`Today's topics (${P[today()].length})`}</button>${showToday?plist(today(),0):""}</div>`;
+  h+=`<div class="card" style="--c:#9b6fd6"><b>Chapters</b><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">${D.map((c,i)=>`<span class="chip" style="background:${c.b};color:${c.c}">${i-(-1)}. ${c.t.split(" ")[0]} ${cnt(i)}/${c.l.length}</span>`).join("")}</div></div>`}
+ if(tab=="syl"){const d0=dn();
+ if(showDone){h=`<div class="row"><button data-sd="0" style="flex:none">Back</button><b style="flex:3;font-size:17px">Done list (${d0})</b></div>`;
+  D.forEach((c,i)=>{const ds=c.l.map((_,t)=>t).filter(t=>S[`${i}-${t}`]);if(!ds.length)return;h+=`<div class="ch"><div class="hd" style="background:${c.b};--c:${c.c}">${ico(i)}<div class="grow"><b>${i-(-1)}. ${c.t}</b></div><small>${ds.length}</small></div>${ds.map(t=>row(i,t)).join("")}</div>`});
+  if(!d0)h+=`<div class="card">Nothing done yet. Finished topics are collected here.</div>`}
+ else{h=`<div class="row"><input type="search" id="q" placeholder="Search topics" value="${q}" style="flex:3"><button data-sd="1" style="flex:none">Done (${d0})</button></div>`;
+  D.forEach((c,i)=>{const ms=c.l.map((_,t)=>t).filter(t=>!S[`${i}-${t}`]&&(!q||c.l[t][0].toLowerCase().includes(q.toLowerCase())));if(!ms.length&&q)return;const o=(open==i||q)&&ms.length,s=secCh(i);
+   h+=`<div class="ch"><div class="hd" data-o="${i}" style="background:${c.b};--c:${c.c}">${ico(i)}<div class="grow"><b>${i-(-1)}. ${c.t}</b><div class="bar"><i style="width:${cnt(i)/c.l.length*100}%"></i></div></div><small style="text-align:right">${cnt(i)}/${c.l.length}${s?`<br>${short(s)}`:""}</small></div>${o?ms.map(t=>row(i,t)).join(""):""}${open==i&&!ms.length&&!q?`<div class="tp">All topics in this chapter are done.</div>`:""}</div>`})}}
+ if(tab=="cal"){if(!sel)sel=today();
+ const WD=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],WC=["#ec6fa5","#9b6fd6","#e0a010","#d4609c","#b48ae8","#3fa86d","#8a1f45"],WB=["#fde1ed","#efe6fb","#fff4cc","#fbdcea","#f3ebfd","#c7ecd5","#f6dde6"];
+ const first=new Date(cy,cm,1,12),nd=32-new Date(cy,cm,32).getDate(),h1=hj(first),h2=hj(new Date(cy,cm,nd,12));
+ const ht=h1.month==h2.month?`${h1.month} ${h1.year}`:`${h1.month} ${h1.year} – ${h2.month} ${h2.year}`;
+ let cells=WD.map((w,i)=>`<i style="background:${WC[i]}">${w}</i>`).join("");
+ for(let k=0;k<first.getDay();k++)cells=`${cells}<div></div>`;
+ for(let d=1;d<=nd;d++){const dt=new Date(cy,cm,d,12),k=dk(dt),pl=P[k]||[];cells=`${cells}<div class="dy ${k==today()?"t":""} ${k==sel?"s":""}" data-day="${k}" style="background:${WB[dt.getDay()]}">${d}<small>${hj(dt).day}</small><span class="pd">${pl.slice(0,4).map(x=>`<u style="background:${D[x.split("-")[0]].c}"></u>`).join("")}</span></div>`}
+ const[sy,sm,sdd]=sel.split("-"),sd=new Date(+sy,sm-1,+sdd,12),hh=hj(sd),w=sd.getDay();
+ h=`<div class="card" style="--c:#f08cb4"><div class="row"><button data-cm="-1" style="flex:none">Prev</button><div style="text-align:center;flex:3"><b style="font-size:17px">${first.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b><br><small style="color:var(--mut)">${ht} AH</small></div><button data-cm="1" style="flex:none">Next</button></div><div class="cal">${cells}</div><p style="margin:10px 0 0;text-align:center"><button data-cm="0" style="padding:7px 14px">Go to today</button></p><small style="color:var(--mut)">Big number: Gregorian. Small number: Hijri.</small></div>
+ <div class="card" style="--c:${WC[w]};background:${WB[w]}"><b style="font-size:17px">${sd.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}</b><br><span style="color:var(--mut)">${hh.day} ${hh.month} ${hh.year} AH</span><div class="row" style="margin-top:12px"><button data-vt="${showDay?0:1}" ${showDay?'style="background:linear-gradient(135deg,#8a1f45,#b8476f)"':""}>${showDay?"Hide topics":`View topics (${(P[sel]||[]).length})`}</button><button data-va="${showAdd?0:1}" style="background:linear-gradient(135deg,#9b6fd6,#c3a4f0)">${showAdd?"Close":"Add a topic"}</button></div>${showDay?(plist(sel,1)||`<p style="color:var(--mut)">No topics planned for this day yet.</p>`):""}${showAdd?`<div class="row"><select data-pc="1">${D.map((c,i)=>`<option value="${i}" ${i==pc?"selected":""}>${i-(-1)}. ${c.t}</option>`).join("")}</select></div><div class="row"><select data-pt="1">${D[pc].l.map((l,i)=>`<option value="${i}" ${i==pt?"selected":""}>${l[0]}</option>`).join("")}</select></div><button data-add="1" style="width:100%">Add to this day</button>`:""}</div>`}
+ if(tab=="timer"){const x=D[T.ch];
+  h=`<div class="card" style="--c:${x.c}"><b>What are you studying?</b><div class="row"><select data-f="ch">${D.map((c,i)=>`<option value="${i}" ${i==T.ch?"selected":""}>${i-(-1)}. ${c.t}</option>`).join("")}</select></div><div class="row"><select data-f="tp"><option value="-1">Whole chapter</option>${x.l.map((l,i)=>`<option value="${i}" ${i==T.tp?"selected":""}>${l[0]}</option>`).join("")}</select></div></div>
+  <div class="card" style="--c:#d4609c"><div class="row seg"><button data-m="up" class="${T.mode=="up"?"on":""}">Count up</button><button data-m="down" class="${T.mode=="down"?"on":""}">Countdown</button></div>
+  <div class="row"><input type="number" min="0" max="23" data-f="gh" value="${T.gh}" placeholder="Hours"><input type="number" min="0" max="59" data-f="gm" value="${T.gm}" placeholder="Minutes"></div>
+  <small style="color:var(--mut)">${T.mode=="down"?"Counts down from the time you set.":"Optional goal: an alarm sounds when you reach it."}</small>
+  <div class="clock" id="clock">00:00:00</div>
+  <div class="row"><button data-a="${T.run?"pause":"start"}">${T.run?"Pause":"Start"}</button><button data-a="fin" style="background:linear-gradient(135deg,#f2b61f,#f8d869);color:#5a1630">Finish and save</button><button data-a="reset" style="background:linear-gradient(135deg,#8a1f45,#b8476f)">Reset</button></div></div>
+  <div class="card" style="--c:#3fb97f"><b>Today</b><br><span style="color:var(--mut)">${short(tdy)} saved. The timer keeps counting if you leave this page.</span></div>`}
+ if(tab=="stats"){const all=sum(H.map(s=>s.sec)),rk=D.map((c,i)=>({i,s:secCh(i)})).filter(r=>r.s>0).sort((a,b)=>b.s-a.s);let ac=0;
+  const stops=rk.map(r=>{const a=ac;ac=ac-(-(r.s/all*100));return `${D[r.i].c} ${a}% ${ac}%`}).join(",");
+  const days={};H.forEach(s=>{days[s.day]=days[s.day]?days[s.day]-(-s.sec):s.sec});const bd=Object.keys(days).sort((a,b)=>days[b]-days[a])[0];
+  h=`<div class="card hero"><div class="ring" style="--p:${p}"><b>${p}%</b></div><div><b style="font-size:18px">Syllabus progress</b><br><span style="color:var(--mut)">${tot-dn()} topics to go</span></div></div>`;
+  h+=`<div class="card" style="--c:#f2b61f"><b>Study time</b>${all?`<div style="display:flex;gap:16px;align-items:center;margin-top:10px"><div class="donut" style="background:conic-gradient(${stops})"><b>${hms(all)}<br>total</b></div><div style="flex:1">${rk.map(r=>`<div style="display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0"><span class="dot" style="background:${D[r.i].c}"></span><span style="flex:1">${D[r.i].t}</span><b>${hms(r.s)}</b></div>`).join("")}</div></div><p style="margin:12px 0 0">Average per session: <b>${hms(all/H.length)}</b></p>`:`<p style="color:var(--mut)">Start the timer and your dashboard will grow here.</p>`}</div>`;
+  if(H.length)h+=`<p style="text-align:center"><button data-ss="${showSess?0:1}">${showSess?"Hide sessions":"Saved sessions"} (${H.length})</button></p>`;
+  if(H.length&&showSess)h+=`<div class="card" style="--c:#8a1f45"><b>Saved sessions</b>${H.slice().reverse().map(s=>`<div class="sr"><span class="dot" style="background:${D[s.ch].c}"></span><span style="flex:1">${name(s)}<br><small style="color:var(--mut)">${s.day}</small></span><input type="number" min="1" data-e="${s.id}" value="${Math.round(s.sec/60)}"><small>min</small><button data-d="${s.id}" style="padding:6px 10px;background:#8a1f45">Delete</button></div>`).join("")}</div>`;
+  h+=`<p style="text-align:center;color:var(--mut);font-size:13px">To keep a PDF, use the page's Export menu and choose PDF.</p>`;
+  h+=`<p style="text-align:center"><button data-r="1" style="background:#e8a0c4">Reset syllabus ticks</button></p>`}
+ $("#app").innerHTML=h;tick();
+ const s=$("#q");if(s){s.oninput=e=>{q=e.target.value;const pos=e.target.selectionStart;render();const n=$("#q");n.focus();n.setSelectionRange(pos,pos)}}
+}
+document.addEventListener("click",e=>{const g=e.target.closest.bind(e.target);let n;
+ if(n=g("nav button")){tab=n.dataset.t;render();return}
+ if(n=g("[data-b]")){S[n.dataset.b]=1;sv();render();return}
+ if(n=g("[data-go]")){const[c,t]=n.dataset.go.split("-");T.ch=+c;T.tp=+t;tab="timer";sv();render();return}
+ if(n=g("[data-tab]")){tab=n.dataset.tab;render();return}
+ if(n=g("[data-sd]")){showDone=n.dataset.sd=="1";render();return}
+ if(n=g("[data-ss]")){showSess=n.dataset.ss=="1";render();return}
+ if(n=g("[data-vt]")){showDay=n.dataset.vt=="1";render();return}
+ if(n=g("[data-va]")){showAdd=n.dataset.va=="1";render();return}
+ if(n=g("[data-vtd]")){showToday=n.dataset.vtd=="1";render();return}
+ if(n=g("[data-day]")){sel=n.dataset.day;showDay=false;showAdd=false;render();return}
+ if(n=g("[data-cm]")){const v=+n.dataset.cm;if(v==0){const t=new Date();cy=t.getFullYear();cm=t.getMonth();sel=today()}else{const d=new Date(cy,cm-(-v),1);cy=d.getFullYear();cm=d.getMonth()}render();return}
+ if(n=g("[data-add]")){const x=`${pc}-${pt}`;P[sel]=P[sel]||[];if(!P[sel].includes(x))P[sel].push(x);sv();render();return}
+ if(n=g("[data-rm]")){const[k,x]=n.dataset.rm.split("|");P[k]=(P[k]||[]).filter(y=>y!=x);sv();render();return}
+ if(n=g("[data-o]")){open=open==+n.dataset.o?-1:+n.dataset.o;render();return}
+ if(n=g("[data-m]")){T.mode=n.dataset.m;sv();render();return}
+ if(n=g("[data-a]")){const a=n.dataset.a;if(a=="start"){T.run=1;T.st=Date.now()}else if(a=="pause"){T.acc=el();T.run=0}else if(a=="fin"){const e2=el()/1000;fin(T.mode=="down"&&goal()?Math.min(e2,goal()):e2)}else{T.run=0;T.acc=0;T.al=0}sv();render();return}
+ if(n=g("[data-d]")){H=H.filter(s=>s.id!=n.dataset.d);sv();render();return}
+ if(n=g("[data-r]")){if(n.dataset.sure){S={};sv();render()}else{n.dataset.sure=1;n.textContent="Tap again to confirm"}}
+});
+document.addEventListener("change",e=>{const d=e.target.dataset;
+ if(d.k){S[d.k]=e.target.checked?1:0;sv();render()}
+ else if(d.pc!==undefined){pc=+e.target.value;pt=0;render()}else if(d.pt!==undefined){pt=+e.target.value;render()}else if(d.f){const v=+e.target.value;if(d.f=="ch"){T.ch=v;T.tp=-1}else T[d.f]=v;sv();render()}
+ else if(d.e){const s=H.find(x=>x.id==d.e);if(s&&+e.target.value>0){s.sec=Math.round(e.target.value*60);sv();render()}}
+});
+setInterval(tick,1000);render();
+</script></body></html>
